@@ -1,0 +1,33 @@
+.sidebar{
+    width:260px;
+    background:#1e293b;
+    color:white;
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+}
+
+.new-chat{
+    background:#3b82f6;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:8px;
+    cursor:pointer;
+    margin-bottom:20px;
+}
+
+.new-chat:hover{
+    background:#2563eb;
+}
+
+.chat-list p{
+    padding:12px;
+    border-radius:8px;
+    cursor:pointer;
+    margin-bottom:10px;
+}
+
+.chat-list p:hover{
+    background:#334155;
+}
